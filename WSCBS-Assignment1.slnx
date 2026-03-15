@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AuthenticationService/AuthenticationService.csproj" />
+  <Project Path="WSCBS-Assignment1/WSCBS-Assignment1.csproj" />
+</Solution>

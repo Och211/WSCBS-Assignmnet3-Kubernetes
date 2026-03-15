@@ -1,0 +1,6 @@
+@WSCBS_Assignment1_HostAddress = http://localhost:5032
+
+GET {{WSCBS_Assignment1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
